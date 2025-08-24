@@ -1,0 +1,3 @@
+# ignora credenciales
+gcp-sa.json
+*.json
